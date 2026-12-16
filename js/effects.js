@@ -1,3 +1,5 @@
+import noUiSlider from '../vendor/nouislider/nouislider.min.mjs';
+
 const imgUploadPreview = document.querySelector('.img-upload__preview img');
 const effectLevel = document.querySelector('.effect-level');
 const effectLevelValue = document.querySelector('.effect-level__value');
@@ -103,6 +105,7 @@ effectsList.addEventListener('change', (evt) => {
   if (currentEffect === 'none') {
     effectLevel.classList.add('hidden');
     imgUploadPreview.style.filter = 'none';
+    effectLevelValue.value = '';
     return;
   }
 
